@@ -1,5 +1,5 @@
 import ScrollReveal from './ScrollReveal'
-
+import ThemeToggle from './toggleTheme'
 import './App.css'
 
 const AdvertBox =  () => {
@@ -20,7 +20,8 @@ const NavBar = () => {
         <img src="custovvia_logo.svg" alt="" className="" />
         <p className="font-bold text-xl">Custovvia</p>
       </div>
-      <div className="lg:w-[20%] flex justify-between ">
+      <div className="lg:w-[30%] flex justify-between ">
+        <ThemeToggle />
         <button className="text-[#0040C1] tracking-tight mx-2">Talk to sales</button>
         <button className="bg-[#155EEF] text-white py-2 px-6 rounded-md">Log in</button>
       </div>
@@ -29,11 +30,11 @@ const NavBar = () => {
 }
 const FirstContainer = () => {
   return(
-    <div className="lg:px-16 lg:w-[50%] py-16 px-4 ">
-    <h1 className="text-4xl my-4 font-semibold">Turn Customer Data Into Lasting Customer Relationships</h1>
-    <p className=" my-4">Custovvia helps customer success teams monitor customer health, identify churn risks, automate engagement, and build stronger customer relationships from a single platform.</p>
-    <div className="flex my-4 lg:w-[40%]">
-        <button className="bg-[#155EEF] text-white py-2 px-6 rounded-md">Log in</button>
+    <div className="lg:px-16 lg:w-[70%] py-16 px-4 m-auto">
+    <h1 className="lg:text-[42px] my-4 font-semibold text-center">Turn Customer Data Into Lasting Customer Relationships</h1>
+    <p className=" my-4 text-center text-[18px]">Custovvia helps customer success teams monitor customer health, identify churn risks, automate engagement, and build stronger customer relationships from a single platform.</p>
+    <div className="flex my-4 lg:w-[40%] m-auto justify-center">
+        <button className="bg-[#155EEF] text-white py-2 px-6 rounded-md mx-2">Log in</button>
         <button className="text-[#0040C1] mx-2">Talk to sales</button>
       </div>
     </div>
@@ -42,7 +43,7 @@ const FirstContainer = () => {
 
 const Screenshot = () => {
   return(
-    <div className="lg:px-16 lg:py-16 py-8 px-4 mask-[linear-gradient(to_bottom,rgba(0,0,0,1)_40%,rgba(0,0,0,0)_100%)] ">
+    <div className="w-[90%] lg:px-16 lg:py-16 py-8 px-4 mask-[linear-gradient(to_bottom,rgba(0,0,0,1)_40%,rgba(0,0,0,0)_100%)] m-auto">
       <img src="background_screenshot.png" alt="" className="border border-[#DCDFEA] rounded-lg" />
     </div>
   )
@@ -51,7 +52,7 @@ const Screenshot = () => {
 const Statistics = () => {
   return(
     <div className="lg:px-16 lg:py-32 py-8 flex flex-col px-4">
-      <h1 className="m-auto text-3xl font-semibold lg:w-1/2 text-center">Join Teams Building Stronger Customer Relationships with Custovvia</h1>
+      <h1 className="m-auto text-3xl font-semibold lg:w-[60%] text-center lg:text-[36px]">Join Teams Building Stronger Customer Relationships with Custovvia</h1>
       <div className="grid grid-cols-2 lg:grid-cols-4 py-12 justify-between gap-x-4">
         <div className="">
           <h3 className="text-3xl font-semibold py-4 text-center">7+</h3>
@@ -83,7 +84,7 @@ const Features = () => {
       <p className="text-[#30374F] py-8 lg:w-1/2 m-auto text-center">Custovvia helps you understand customer behavior, spot risks early, and take the right actions before small issues become lost opportunities.</p>
       </div>
       <div className="grid lg:grid-cols-2 grid-cols-1 gap-y-8 gap-x-10">
-        <div className="bg-[#F9F9FB] flex flex-col rounded-lg p-4">
+        <div className="bg-[#F9F9FB] dark:bg-[#1e2d4d] flex flex-col rounded-lg p-4">
           <div className=" m-auto">
           <img src="grid_image_1.svg" alt="" className="" />
           </div>
@@ -92,7 +93,7 @@ const Features = () => {
           <p className="text-sm py-2">Centralize customer information, interactions, documents, and activity in a single workspace.</p>
           </div>
         </div>
-        <div className="bg-[#F9F9FB] flex flex-col rounded-lg p-4">
+        <div className="bg-[#F9F9FB] dark:bg-[#1e2d4d] flex flex-col rounded-lg p-4">
           <div className=" m-auto">
           <img src="grid_image_2.svg" alt="" className="" />
           </div>
@@ -101,7 +102,7 @@ const Features = () => {
           <p className="text-sm py-2">Track customer health in real time and identify risks before they impact retention.</p>
           </div>
         </div>
-        <div className="bg-[#F9F9FB] flex flex-col rounded-lg p-4">
+        <div className="bg-[#F9F9FB] dark:bg-[#1e2d4d] flex flex-col rounded-lg p-4">
           <div className=" m-auto">
           <img src="grid_image_3.svg" alt="" className="" />
           </div>
@@ -110,7 +111,7 @@ const Features = () => {
           <p className="text-sm py-2">Automate customer success workflows and ensure consistent engagement at every stage.</p>
           </div>
         </div>
-        <div className="bg-[#F9F9FB] flex flex-col rounded-lg p-4">
+        <div className="bg-[#F9F9FB] dark:bg-[#1e2d4d] flex flex-col rounded-lg p-4">
           <div className=" m-auto">
           <img src="grid_image_4.svg" alt="" className="" />
           </div>
@@ -180,8 +181,8 @@ const Testimonials = () => {
       <p className="text-center text-[#30374F] py-4">See how teams use Custovvia to gain visibility into customer health, automate engagement, and build stronger relationships that drive retention and long term success.</p>
       </div>
       <div className="grid lg:grid-cols-4 gap-4 py-6">
-        <div className="bg-[#F9F9FB] rounded-md p-4 flex flex-col justify-between">            
-          <p className="text-[#404968] pb-8">"Custovvia completely changed how we manage customer relationships. We can now identify risks early and take action before customers churn."</p>
+        <div className="bg-[#F9F9FB] dark:bg-[#1e2d4d] rounded-md p-4 flex flex-col justify-between">            
+          <p className="text-[#404968] dark:text-white pb-8">"Custovvia completely changed how we manage customer relationships. We can now identify risks early and take action before customers churn."</p>
           <div className="flex">
             <img src="sarah_johnson.png" alt="" className="" />
             <div className="flex flex-col">
@@ -190,8 +191,8 @@ const Testimonials = () => {
             </div>
           </div>
         </div>
-        <div className="bg-[#F9F9FB] rounded-md p-4 flex flex-col justify-between">
-          <p className="text-[#404968] pb-8">"The health scoring system gives our team a clear understanding of which accounts need attention. It has become an essential part of our customer success workflow."</p>
+        <div className="bg-[#F9F9FB] dark:bg-[#1e2d4d] rounded-md p-4 flex flex-col justify-between">
+          <p className="text-[#404968] dark:text-white pb-8">"The health scoring system gives our team a clear understanding of which accounts need attention. It has become an essential part of our customer success workflow."</p>
           <div className="flex">
             <img src="micheal_idowu.png" alt="" className="" />
             <div className="flex flex-col">
@@ -200,8 +201,8 @@ const Testimonials = () => {
             </div>
           </div>
         </div>
-        <div className="bg-[#F9F9FB] rounded-md p-4 flex flex-col justify-between">
-          <p className="text-[#404968] pb-8">"The playbooks helped us standardize onboarding and follow-up processes across our team. What used to take hours now happens automatically."</p>
+        <div className="bg-[#F9F9FB] dark:bg-[#1e2d4d] rounded-md p-4 flex flex-col justify-between">
+          <p className="text-[#404968] dark:text-white pb-8">"The playbooks helped us standardize onboarding and follow-up processes across our team. What used to take hours now happens automatically."</p>
           <div className="flex">
             <img src="emily_roberts.png" alt="" className="" />
             <div className="flex flex-col">
@@ -210,8 +211,8 @@ const Testimonials = () => {
             </div>
           </div>
         </div>
-        <div className="bg-[#F9F9FB] rounded-md p-4 flex flex-col justify-between">
-          <p className="text-[#404968] pb-8">"Custovvia helped us identify at-risk customers earlier and significantly improved our customer engagement process."</p>
+        <div className="bg-[#F9F9FB] dark:bg-[#1e2d4d] rounded-md p-4 flex flex-col justify-between">
+          <p className="text-[#404968] dark:text-white pb-8">"Custovvia helped us identify at-risk customers earlier and significantly improved our customer engagement process."</p>
           <div className="flex">
             <img src="femi_davis.png" alt="" className="" />
             <div className="flex flex-col">
@@ -228,7 +229,7 @@ const Testimonials = () => {
 const Get_Started = () => {
   return(
     <div className="py-8 lg:py-16 lg:px-16 px-4 ">
-      <div className="relative flex overflow-hidden bg-[linear-gradient(to_right,#004EEB_0%,#000000_20%,#2970FF_50%,#000000_80%)] rounded-lg">
+      <div className="relative flex overflow-hidden bg-[linear-gradient(28deg,rgba(2,0,36,1)_0%,rgba(33,33,97,1)_35%,rgba(0,0,0,1)_100%)] rounded-lg">
       <div className="flex flex-col lg:w-[55%] p-4">
         <h1 className="lg:text-3xl  my-4 text-white">Start Building Healthier Customer Relationships Today</h1>
         <p className=" my-4 text-white">Give your team the tools they need to retain customers, reduce churn, and unlock growth opportunities with confidence.</p>
@@ -252,10 +253,10 @@ const Footer = () => {
         <h1 className="font-bold text-4xl">Custovvia</h1>
       </div>
       <div className="flex m-auto lg:w-[30%] justify-between py-4">
-        <img src="twitter.svg" alt="" className="mx-2" />
-        <img src="facebook.svg" alt="" className="mx-2" />
-        <img src="instagram.svg" alt="" className="mx-2" />
-        <img src="linkedin.svg" alt="" className="mx-2" />
+        <img src="twitter.svg" alt="" className="mx-2"/>
+        <img src="facebook.svg" alt="" className="mx-2"/>
+        <img src="instagram.svg" alt="" className="mx-2"/>
+        <img src="linkedin.svg" alt="" className="mx-2"/>
       </div>
       <div className="text-center py-4">
         <p className=""><span className="font-semibold ">Send Your Feedback :</span>hello@custovvia.com</p>
@@ -275,12 +276,9 @@ const Footer = () => {
 export default function App() {
   return (
 <div className="">
-  <AdvertBox />
   <NavBar />
   <ScrollReveal>
   <FirstContainer />
-  </ScrollReveal>
-  <ScrollReveal>
   <Screenshot />
   </ScrollReveal>
   <ScrollReveal>
