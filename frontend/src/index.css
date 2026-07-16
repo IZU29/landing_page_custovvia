@@ -11,7 +11,7 @@
 }
 @layer base {
   body {
-    @apply font-sans bg-[#F9F9FB] text-[#111322];
+    @apply font-sans bg-[white] text-[#111322];
     transition: background-color 0.2s ease, color 0.2s ease;
   }
 
